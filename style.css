@@ -1,0 +1,60 @@
+body {
+    font-family: Georgia, serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+.header {
+    border-bottom: 3px solid #003366;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.site-title {
+    font-size: 32px;
+    color: #003366;
+    margin: 0;
+    font-weight: bold;
+}
+
+.tagline {
+    color: #666;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.article {
+    background: white;
+    padding: 30px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.article-title {
+    font-size: 28px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+.meta {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+.content p {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.quote {
+    border-left: 4px solid #003366;
+    padding-left: 20px;
+    margin: 20px 0;
+    font-style: italic;
+    color: #555;
+}
